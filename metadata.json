@@ -1,0 +1,6 @@
+{
+  "name": "EnCore — Cloud & Offline Music Player",
+  "description": "Liquid-glass cloud-hosted music player with real browser audio playback, IndexedDB offline storage, playlists, and optional Spotify integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

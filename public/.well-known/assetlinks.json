@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.corrmu.twa",
+      "sha256_cert_fingerprints": [
+        "D9:6B:71:60:2B:60:21:7F:D4:A3:61:A4:BA:DB:4C:56:D6:A8:AD:03:4B:51:8B:41:32:E1:FD:D0:D4:2D:36:B6"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.wencore.twa",
+      "sha256_cert_fingerprints": [
+        "7F:0F:22:FC:BC:04:2E:C0:AA:CD:22:AA:D1:8E:00:02:83:D1:6C:23:20:18:70:CD:00:15:63:80:08:E1:78:20"
+      ]
+    }
+  }
+]

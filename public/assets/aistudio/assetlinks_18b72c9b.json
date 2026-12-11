@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.eencore.twa",
+        "sha256_cert_fingerprints": ["7F:9F:22:FC:BC:04:2E:C9:AA:CD:22:AA:D1:8E:09:02:83:D1:6C:23:2D:18:70:CD:0D:15:63:80:08:E1:78:20"]
+      }
+    }]
